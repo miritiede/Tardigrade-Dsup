@@ -12,7 +12,7 @@ Tardigrades are micro-animals with the ability to survive extreme conditions suc
 | 1 | Which regions of Dsup are strongly positively charged and intrinsically disordered, and do they match the regions linked to nucleosome binding in the literature? | In progress |
 
 ## Background information on Dsup
-Dsup stands for damage suppressor protein, and is according to current findings, unique to the tardigrade species Ramazzoottius varieornatus with only one potential ortholog found in one other species. Dsup is a largely disordered protein, meaning most of it is found in an unfolded state. It is a positively charged protein with a net charge of +23. It is said to protect the DNA from ionizing radiation, which can cause harmful single- or double strand-breaks.  While the exact mechanisms of Dsup are yet to be uncovered, there are findings that inserting the gene encoding Dsup into living cell cultures increases their survival after being exposed to radiation, for example X-rays [1]. 
+Dsup stands for damage suppressor protein, and is according to current findings, unique to the tardigrade species Ramazzoottius varieornatus with only one potential ortholog found in one other subspecies. Dsup is a largely disordered protein, meaning most of it is found in an unfolded state. It is a positively charged protein with a net charge of +23. It is said to protect the DNA from ionizing radiation, which can cause harmful single- or double strand-breaks.  While the exact mechanisms of Dsup are yet to be uncovered, there are findings that inserting the gene encoding Dsup into living cell cultures increases their survival after being exposed to radiation, for example X-rays [1]. 
 There are different theories on how Dsup protects the DNA, either directly by binding to the DNA or nucleosomes, dehydrating the DNA or inducing conformational changes in it, or indirectly through forming protein-DNA crosslinks or enhancing the efficiency of DNA repair mechanisms [2].
 
 
@@ -41,13 +41,12 @@ See also ./raw_data
 ![Charged residues of Dsup](data/figures/fig2_dsup_chargedAS.png)
 *Figure 2: Amount of charged residues in Dsup*
 
-**Local charge distribution.** The sliding window analysis (window size 50, Figure 3) shows that the charge is not distributed evenly along the sequence. The N-terminal part (position ~0 to 100) is roughly neutral to slightly positive. Around position 150 to 210 the net charge drops to about -5, which marks a more acidic region. After that, the charge rises again, with a local maximum around position 250 (~+8), a dip near position 290 and a steady increase towards the C-terminus, which reaches the highest value of the whole protein (~+14). The C-terminal region is thus strongly positively charged.
+**Local charge distribution.** The sliding window analysis (window size 50, Figure 3) shows that the charge is not distributed evenly along the sequence. The N-terminal part (position 0 to 100) is roughly neutral to slightly positive. Around position 150 to 210 the net charge drops to about -5, which marks a more acidic region. After that, the charge rises again, with a local maximum around position 250 (+8), a dip near position 290 and a steady increase towards the C-terminus, which reaches the highest value of the whole protein (~+14). The C-terminal region is thus strongly positively charged.
 ![sliding window analysis](data/figures/fig03_dsup_window_50_charge.png)
 *Figure 3: Sliding window analysis of Dsup local charge distribution*
 
 **Interpretation.** A positively charged, flexible region is well suited to interact with the negatively charged phosphate backbone of DNA. This is consistent with the proposed role of Dsup as a DNA-associated protective protein, where the C-terminal region is thought to be important for binding to chromatin. The charge profile alone does not prove binding or protection, but it supports this hypothesis.
 
-## How to run
 
 ## Project structure 
 
@@ -67,13 +66,12 @@ I used Claude (Anthropic) as a learning aid and to debug code:
 - to answer technical questions about VS Code, Git and Biopython.
   
 The analysis code was written by me, the figures were generated from my own scripts,
-and I checked all cited literature myself. Interpretations of the results are my own
-and should be read as hypotheses, not as validated findings.
+and I checked all cited literature myself. Interpretations of the results are my own and should be read as hypotheses, not as validated findings.
 
 ## About
 I am a Bachelor's student in Integrated Life Sciences (Biology, Biophysics and Biomathematics) in my third Semester at FAU Erlangen-Nürnberg with an interest in bioinformatics/computational biology. This project is part of my self-directed learning in this area. 
 
 ## License
-Code is release under the MIT License (see 'LICENSE')
+Code is released under the MIT License (see 'LICENSE')
 
 
