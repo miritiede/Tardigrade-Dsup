@@ -12,7 +12,7 @@ Tardigrades are micro-animals with the ability to survive extreme conditions suc
 | 1 | Which regions of Dsup are strongly positively charged and intrinsically disordered, and do they match the regions linked to nucleosome binding in the literature? | In progress |
 
 ## Background information on Dsup
-Dsup stands for damage suppressor protein, and is according to current findings, unique to the tardigrade species Ramazzoottius varieornatus with only one potential ortholog found in one other subspecies. Dsup is a largely disordered protein, meaning most of it is found in an unfolded state. It is a positively charged protein with a net charge of +23. It is said to protect the DNA from ionizing radiation, which can cause harmful single- or double strand-breaks.  While the exact mechanisms of Dsup are yet to be uncovered, there are findings that inserting the gene encoding Dsup into living cell cultures increases their survival after being exposed to radiation, for example X-rays [1]. 
+Dsup stands for damage suppressor protein, and is according to current findings, unique to the tardigrade species Ramazzoottius varieornatus with only one potential ortholog found in one other species. Dsup is a largely disordered protein, meaning most of it is found in an unfolded state. It is a positively charged protein with a net charge of +23. It is said to protect the DNA from ionizing radiation, which can cause harmful single- or double strand-breaks.  While the exact mechanisms of Dsup are yet to be uncovered, there are findings that inserting the gene encoding Dsup into living cell cultures increases their survival after being exposed to radiation, for example X-rays [1]. 
 There are different theories on how Dsup protects the DNA, either directly by binding to the DNA or nucleosomes, dehydrating the DNA or inducing conformational changes in it, or indirectly through forming protein-DNA crosslinks or enhancing the efficiency of DNA repair mechanisms [2].
 
 
@@ -41,7 +41,7 @@ See also ./raw_data
 ![Charged residues of Dsup](data/figures/fig2_dsup_chargedAS.png)
 *Figure 2: Amount of charged residues in Dsup*
 
-**Local charge distribution.** The sliding window analysis (window size 50, Figure 3) shows that the charge is not distributed evenly along the sequence. The N-terminal part (position 0 to 100) is roughly neutral to slightly positive. Around position 150 to 210 the net charge drops to about -5, which marks a more acidic region. After that, the charge rises again, with a local maximum around position 250 (+8), a dip near position 290 and a steady increase towards the C-terminus, which reaches the highest value of the whole protein (~+14). The C-terminal region is thus strongly positively charged.
+**Local charge distribution.** The sliding window analysis (window size 50, Figure 3) shows that the charge is not distributed evenly along the sequence. The N-terminal part (position 1 to 100) is roughly neutral to slightly positive. Around position 150 to 210 the net charge drops to about -5, which marks a more acidic region. After that, the charge rises again, with a local maximum around position 250 (+8), a dip near position 290 and a steady increase towards the C-terminus, which reaches the highest value of the whole protein (~+14). The C-terminal region is thus strongly positively charged.
 ![sliding window analysis](data/figures/fig03_dsup_window_50_charge.png)
 *Figure 3: Sliding window analysis of Dsup local charge distribution*
 
@@ -52,7 +52,7 @@ See also ./raw_data
 
 ## References
 1. Kasianchuk N, Rzymski P, Kaczmarek Ł. The biomedical potential of tardigrade proteins: A review. *Biomed Pharmacother*. 2023 Feb;158:114063. doi: [10.1016/j.biopha.2022.114063](https://doi.org/10.1016/j.biopha.2022.114063). PMID: [36495665](https://pubmed.ncbi.nlm.nih.gov/36495665/).
-2. Woodward TJ, Washington MT. Insights into Tardigrade Damage-Suppression Protein, Dsup. *Biomolecules*. 2026 Mar 18;16(3):455. doi: [10.3390/biom16030455](https://www.mdpi.com/2218-273X/16/3/455?utm_source=chatgpt.com). PMID: [41897390](https://pubmed.ncbi.nlm.nih.gov/41897390/); PMCID: PMC13024180.
+2. Woodward TJ, Washington MT. Insights into Tardigrade Damage-Suppression Protein, Dsup. *Biomolecules*. 2026 Mar 18;16(3):455. doi: [10.3390/biom16030455](https://www.mdpi.com/2218-273X/16/3/455?utm). PMID: [41897390](https://pubmed.ncbi.nlm.nih.gov/41897390/); PMCID: PMC13024180.
 3. Uversky VN, Gillespie JR, Fink AL. Why are "natively unfolded" proteins unstructured under physiologic conditions? *Proteins.* 2000 Nov 15;41(3):415-27. doi: [10.1002/1097-0134(20001115)41:3<415::aid-prot130>3.0.co;2-7](https://doi.org/10.1002/1097-0134(20001115)41:3%3C415::aid-prot130%3E3.0.co;2-7). PMID: 11025552.
 
 ## Use of AI tools
