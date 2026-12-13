@@ -54,6 +54,7 @@ See also ./raw_data
 1. Kasianchuk N, Rzymski P, Kaczmarek Ł. The biomedical potential of tardigrade proteins: A review. *Biomed Pharmacother*. 2023 Feb;158:114063. doi: [10.1016/j.biopha.2022.114063](https://doi.org/10.1016/j.biopha.2022.114063). PMID: [36495665](https://pubmed.ncbi.nlm.nih.gov/36495665/).
 2. Woodward TJ, Washington MT. Insights into Tardigrade Damage-Suppression Protein, Dsup. *Biomolecules*. 2026 Mar 18;16(3):455. doi: [10.3390/biom16030455](https://www.mdpi.com/2218-273X/16/3/455?utm). PMID: [41897390](https://pubmed.ncbi.nlm.nih.gov/41897390/); PMCID: PMC13024180.
 3. Uversky VN, Gillespie JR, Fink AL. Why are "natively unfolded" proteins unstructured under physiologic conditions? *Proteins.* 2000 Nov 15;41(3):415-27. doi: [10.1002/1097-0134(20001115)41:3<415::aid-prot130>3.0.co;2-7](https://doi.org/10.1002/1097-0134(20001115)41:3%3C415::aid-prot130%3E3.0.co;2-7). PMID: 11025552.
+4. Zarubin M, Murugova T, Ryzhykau Y, Ivankov O, Uversky VN, Kravchenko E. Structural study of the intrinsically disordered tardigrade damage suppressor protein (Dsup) and its complex with DNA. *Sci Rep*. 2024 Oct 2;14(1):22910. doi: [10.1038/s41598-024-74335-2](https://doi.org/10.1038/s41598-024-74335-2). PMID: 39358423; PMCID: [PMC11447161](https://pmc.ncbi.nlm.nih.gov/articles/PMC11447161/).
 
 ## Use of AI tools
 The project idea, the choice of Dsup and the research question are my own. Where possible,
