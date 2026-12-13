@@ -28,7 +28,7 @@ See also ./raw_data
 
 **Structure confidence.** Per-residues pLDDT values were read from the B-factor column of the AlphaFold mmCIF file (C-alfa atoms) and plotted. This is only an indirect method of assessing the structural disorder since residues with pLDDT below 50 (very low confidence in the AlphaFold DB classification) are considered to be likely disordered. That means, pLDDT is a confidence measure of the prediciton, not a direct measure of disorder. 
 
-**Software.**
+
 
 ## Results
 **Amino acid composition and charge distribution of Dsup**
@@ -45,10 +45,16 @@ See also ./raw_data
 ![sliding window analysis](data/figures/fig03_dsup_window_50_charge.png)
 *Figure 3: Sliding window analysis of Dsup local charge distribution*
 
-**Interpretation.** A positively charged, flexible region is well suited to interact with the negatively charged phosphate backbone of DNA. This is consistent with the proposed role of Dsup as a DNA-associated protective protein, where the C-terminal region is thought to be important for binding to chromatin. The charge profile alone does not prove binding or protection, but it supports this hypothesis.
+**Predicted structural confidence (AlphaFold pLDDT).** The per-residue pLDDT profile of the AlphaFold model of Dsup (Figure 4) is low for most of the sequence: 54.2% of the residues have a pLDDT below 50 and 89.9% below 70. Only a single region between roughly residues 145 and 210 reaches values above 70 (maximum ~82), and no residue exceeds 90. Low pLDDT values are commonly associated with intrinsically disordered regions. The N-terminal (~1-140) and C-terminal (~230-445) parts are the least confidently predicted, however there is a spike in the confidence at the very end of the C-terminal, reaching just above the 70. Interestingly, the more confident middle region overlaps with the segment where the sliding-window analysis shows a negative net charge (Figure 3).
+
+An important limitation is that pLDDT is a confidence score of the prediction and not a direct measure of disorder. Low values can also arise for regions that are simply poorly predicted, and regions that fold only upon binding can show low scores as well. The profile is therefore only indirect evidence and does not replace experimental structure determination.
+
+This pattern agrees with the literature: a disorder prediction study reported that Dsup is highly disordered, with a more ordered, relatively hydrophobic middle region (residues 142-209) and mainly disordered, hydrophilic and positively charged termini, and SAXS and CD spectroscopy experiments confirmed that Dsup is largely disordered in solution (at least 62-66% disordered) [4]. These experiments describe the protein as a whole and cannot resolve individual regions, so they support the overall picture but not the position-specific pattern found here.
 
 
-## Project structure 
+**Interpretation.** A positively charged, flexible region is well suited to interact with the negatively charged phosphate backbone of DNA. This is consistent with the proposed role of Dsup as a DNA-associated protective protein, where the C-terminal region is thought to be important for binding to chromatin. The charge profile and the pLDDT values alone do not prove binding or protection, but they support this hypothesis.
+![plot of the pLDDT values for Dsup](data/figures/fig04_dsup_pLDDT_values.png)
+ 
 
 ## References
 1. Kasianchuk N, Rzymski P, Kaczmarek Ł. The biomedical potential of tardigrade proteins: A review. *Biomed Pharmacother*. 2023 Feb;158:114063. doi: [10.1016/j.biopha.2022.114063](https://doi.org/10.1016/j.biopha.2022.114063). PMID: [36495665](https://pubmed.ncbi.nlm.nih.gov/36495665/).
