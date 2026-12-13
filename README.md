@@ -50,10 +50,11 @@ See also ./raw_data
 An important limitation is that pLDDT is a confidence score of the prediction and not a direct measure of disorder. Low values can also arise for regions that are simply poorly predicted, and regions that fold only upon binding can show low scores as well. The profile is therefore only indirect evidence and does not replace experimental structure determination.
 
 This pattern agrees with the literature: a disorder prediction study reported that Dsup is highly disordered, with a more ordered, relatively hydrophobic middle region (residues 142-209) and mainly disordered, hydrophilic and positively charged termini, and SAXS and CD spectroscopy experiments confirmed that Dsup is largely disordered in solution (at least 62-66% disordered) [4]. These experiments describe the protein as a whole and cannot resolve individual regions, so they support the overall picture but not the position-specific pattern found here.
-
+![plot of the pLDDT values for Dsup](data/figures/fig04_dsup_pLDDT_values.png)
+*Figure 4: plot of the pLDDT values for Dsup*
 
 **Interpretation.** A positively charged, flexible region is well suited to interact with the negatively charged phosphate backbone of DNA. This is consistent with the proposed role of Dsup as a DNA-associated protective protein, where the C-terminal region is thought to be important for binding to chromatin. The charge profile and the pLDDT values alone do not prove binding or protection, but they support this hypothesis.
-![plot of the pLDDT values for Dsup](data/figures/fig04_dsup_pLDDT_values.png)
+
  
 
 ## References
